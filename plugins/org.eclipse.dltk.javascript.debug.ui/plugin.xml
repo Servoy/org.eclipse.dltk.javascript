@@ -202,13 +202,6 @@
       <part id="org.eclipse.dltk.javascript.ui.editor.JavascriptEditor"></part>
     </actionSetPartAssociation>
   </extension>
-  <extension point="org.eclipse.ui.actionSetPartAssociations">
-    <actionSetPartAssociation
-      targetID="org.eclipse.debug.ui.launchActionSet">
-      <part id="org.eclipse.dltk.ui.ScriptExplorer"></part>
-      <part id="org.eclipse.dltk.javascript.ui.editor.JavascriptEditor"></part>
-    </actionSetPartAssociation>
-  </extension>
   <!-- TODO Test if these consolePatternMatchListeners are valid for javascript ? -->
   <extension point="org.eclipse.ui.console.consolePatternMatchListeners">
     <consolePatternMatchListener
